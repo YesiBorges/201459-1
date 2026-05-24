@@ -1,0 +1,1846 @@
+[
+  {
+    "id": "1",
+    "question": "¿Cuáles de las siguientes son dos características de un cable de fibra óptica? Elija dos opciones.",
+    "options": [
+      "Es más caro que el cable UTP.",
+      "Combina las técnicas de anulación, protección y trenzado para proteger los datos.",
+      "No lo afectan la EMI ni la RFI.",
+      "Cada par de cables se encuentra envuelto en papel metálico.",
+      "Típicamente, contiene cuatro pares de hilos de fibra óptica."
+    ],
+    "answer": [
+      "Es más caro que el cable UTP.",
+      "No lo afectan la EMI ni la RFI."
+    ],
+    "explanation": "El cableado de fibra óptica admite un mayor ancho de banda que el UTP para distancias más grandes. La fibra es inmune a la EMI y a la RFI, pero es más costosa, es más difícil de instalar y requiere más precauciones de seguridad.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "2",
+    "question": "Con el uso del cable de cobre de par trenzado sin blindaje en una red, ¿qué causa croostalk dentro de los pares de cables?",
+    "options": [
+      "el uso de alambre trenzado para proteger los pares de cables adyacentes",
+      "el campo magnético alrededor de los pares adyacentes de alambre",
+      "la colisión causada por dos nodos que intentan usar los medios simultáneamente",
+      "el reflejo de la onda eléctrica de vuelta desde el extremo lejano del cable"
+    ],
+    "answer": [
+      "el campo magnético alrededor de los pares adyacentes de alambre"
+    ],
+    "explanation": "Crosstalk es un tipo de ruido o interferencia que se produce cuando la transmisión de la señal en un cable interfiere con otro cable. Cuando la corriente fluye a través de un cable, se produce un campo magnético. El campo magnético producido interconectará la señal transportada en el cable adyacente.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "4",
+    "question": "Además de la longitud del cable, ¿cuáles son los otros dos factores que podrían interferir en la comunicación por cables UTP? Elija dos opciones.",
+    "options": [
+      "Interferencia electromagnética",
+      "Tamaño de la red",
+      "Ancho de banda",
+      "Crosstalk",
+      "Técnica de modulación de señal"
+    ],
+    "answer": [
+      "Interferencia electromagnética",
+      "Crosstalk"
+    ],
+    "explanation": "Los medios de cobre se utilizan de manera extensiva en las comunicaciones de red. Sin embargo, estos medios están limitados por la distancia y la interferencia de señal. Los datos se transmiten por cables de cobre como impulsos eléctricos, que son susceptibles a la interferencia de dos orígenes:\nInterferencia electromagnética (EMI) o interferencia de radiofrecuencia (RFI): las señales de EMI y RFI pueden distorsionar y dañar las señales de datos que transportan los medios de cobre.\nCrosstalk: se trata de una perturbación causada por los campos eléctricos o magnéticos de una señal de un hilo a la señal de un hilo adyacente.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "5",
+    "question": "Consulte el gráfico. ¿Qué tipo de cableado se muestra?",
+    "options": [
+      "Fibra",
+      "Coaxial",
+      "UTP",
+      "STP"
+    ],
+    "answer": [
+      "UTP"
+    ],
+    "explanation": "El cableado de red incluye diferentes tipos de cables:\nUTP Consta de cuatro pares de hilos codificados por colores que están trenzados entre sí y recubiertos con un revestimiento de plástico flexible.\nSTP utiliza cuatro pares de hilos. Cada uno de estos pares está empaquetado primero con un blindaje de hoja metálica y, luego, el conjunto se empaqueta con una malla tejida o una hoja metálica.\nEl cable coaxial utiliza un conductor de cobre y una capa de aislamiento plástico flexible rodea el conductor de cobre.\nEl cable de fibra es un vidrio flexible, extremadamente delgado y transparente rodeada de aislamiento de plástico.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "6",
+    "question": "¿Cuáles son los dos dispositivos que comúnmente afectan las redes inalámbricas? (Elija dos opciones).",
+    "options": [
+      "Lámparas incandescentes",
+      "Centros de entretenimiento",
+      "Microondas",
+      "Discos duros externos",
+      "Teléfonos inalámbricos",
+      "Reproductores de Blu-ray"
+    ],
+    "answer": [
+      "Microondas",
+      "Teléfonos inalámbricos"
+    ],
+    "explanation": "La interferencia de radiofrecuencia (RFI, Radio Frequency Interference) es la interferencia causada por los trasmisores de radio y otros dispositivos que transmiten la misma frecuencia.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "7",
+    "question": "¿Cuáles dos instrucciones describen los servicios proporcionados por la capa de enlace de datos? (Escoja dos opciones).",
+    "options": [
+      "Define el esquema de direccionamiento de entrega de extremo a extremo.",
+      "Gestiona el acceso de tramas a los medios de red.",
+      "Mantiene la ruta entre los dispositivos de origen y destino durante la transmisión de datos.",
+      "Garantiza que los datos de la aplicación se transmitan de acuerdo con la priorización.",
+      "Proporciona una entrega fiable a través del establecimiento de enlaces y el control de flujo.",
+      "Empaque varias PDU de capa 3 en un formato de trama que es compatible con la interfaz de red."
+    ],
+    "answer": [
+      "Gestiona el acceso de tramas a los medios de red.",
+      "Empaque varias PDU de capa 3 en un formato de trama que es compatible con la interfaz de red."
+    ],
+    "explanation": "La capa de enlace de datos del modelo OSI se divide en dos subcapas: la subcapa de control de acceso al medio (MAC) y la subcapa de control de enlace lógico (LLC). LLC forma una trama de la PDU de capa de red en un formato que se ajusta a los requisitos de la interfaz de red y los medios. Una PDU de capa de red puede ser para IPv4 o IPv6. La sub-capa MAC he MAC define los procesos de acceso al medio que realiza el hardware. Gestiona el acceso de trama a los medios de red de acuerdo con los requisitos de señalización física (cable de cobre, fibra óptica, inalámbrica, etc.)",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "8",
+    "question": "¿Cuál es la función del valor CRC que se encuentra en el campo FCS de una trama?",
+    "options": [
+      "Verificar la dirección física que se encuentra en la trama.",
+      "Verificar la integridad de la trama recibida.",
+      "Calcular el encabezado checksum para el campo de datos de la trama.",
+      "Verificar la dirección lógica que se encuentra en la trama."
+    ],
+    "answer": [
+      "Verificar la integridad de la trama recibida."
+    ],
+    "explanation": "El valor CRC del campo FCS de la trama recibida se compara con el valor CRC calculado para verificar la integridad de dicha trama. Si los dos valores no coinciden, se descarta la trama.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "9",
+    "question": "¿Qué contiene el tráiler de una trama de enlace de datos?",
+    "options": [
+      "DATA",
+      "Detección de errores",
+      "Dirección lógica",
+      "Dirección física"
+    ],
+    "answer": [
+      "Detección de errores"
+    ],
+    "explanation": "El tráiler de una trama de enlace de datos contiene la información de detección de errores pertinente a la trama incluida en el campo FCS. El encabezado contiene información de control, como el direccionamiento, mientras que el área que indica la palabra “data” (datos) incluye los datos, la PDU de la capa de transporte y el encabezado IP.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "10",
+    "question": "¿Cuál de estas afirmaciones describe una característica de los campos de encabezado de la trama de la capa de enlace de datos?",
+    "options": [
+      "Los campos de encabezado de la trama de Ethernet contienen las direcciones de origen y destino de la capa 3.",
+      "Incluyen información sobre las aplicaciones de usuario.",
+      "Varían según los protocolos.",
+      "Todos incluyen los campos de control del flujo y de conexión lógica."
+    ],
+    "answer": [
+      "Varían según los protocolos."
+    ],
+    "explanation": "Todos los protocolos de capa de enlace de datos encapsulan la PDU de la capa 3 dentro del campo de datos de la trama. Sin embargo, la estructura de la trama y los campos contenidos en el encabezado varían de acuerdo con el protocolo. Los distintos protocolos de capa de enlace de datos pueden utilizar campos distintos, como prioridad/calidad de servicio, control de conexión lógica, control de enlace físico, control del flujo y control de congestión.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "11",
+    "question": "Un equipo de redes compara las topologías físicas WAN para la conexión de sitios remotos al edificio de una oficina central. ¿Qué topología proporciona alta disponibilidad y conecta algunos sitios remotos, pero no todos?",
+    "options": [
+      "Malla parcial",
+      "Hub-and-spoke",
+      "Malla",
+      "Punto a punto"
+    ],
+    "answer": [
+      "Malla parcial"
+    ],
+    "explanation": "Las topologías de malla parcial proporcionan alta disponibilidad porque interconectan varios sitios remotos, pero no requieren una conexión entre todos los sitios remotos. Las topologías de malla requieren enlaces punto a punto, donde cada sistema esté conectado a todos los demás sistemas. Una topología punto a punto se da cuando cada dispositivo está conectado a un dispositivo. Las topologías hub-and-spoke utilizan un dispositivo central en una topología en estrella que se conecta a otros dispositivos punto a punto.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "12",
+    "question": "¿Qué dos campos o características examina Ethernet para determinar si una trama recibida es pasada a la capa de enlace de datos o descartada por la NIC? (Escoja dos opciones).",
+    "options": [
+      "Dirección MAC de origen",
+      "Secuencia de verificación de trama",
+      "tamaño mínimo de trama",
+      "CEF",
+      "MDIX automático"
+    ],
+    "answer": [
+      "Secuencia de verificación de trama",
+      "tamaño mínimo de trama"
+    ],
+    "explanation": "Una trama Ethernet no se procesa y se descarta si es menor que el mínimo (64 bytes) o si el valor de la secuencia de comprobación de trama calculada (FCS) no coincide con el valor FCS recibido. Auto-MDIX (cruce automático de interfaz dependiente del medio) es tecnología de capa 1 que detecta los tipos de cable directo o cruzado. La dirección MAC de origen no se utiliza para determinar cómo se recibe la trama. CEF (Cisco Express Forwarding) es una tecnología utilizada para acelerar switching a nivel 3.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "13",
+    "question": "¿Qué tipo de comunicación de medios no requiere arbitraje en la capa de enlace de datos?",
+    "options": [
+      "Acceso controlado",
+      "Semidúplex",
+      "Dúplex completo",
+      "determinante"
+    ],
+    "answer": [
+      "Dúplex completo"
+    ],
+    "explanation": "Comunicación half-duplex: los dos dispositivos pueden transmitir y recibir en los medios pero no pueden hacerlo simultáneamente. Comunicación full-dúplex: los dos dispositivos pueden transmitir y recibir en los medios al mismo tiempo. La comunicación semidúplex suele basarse en la contencion, mientras que el acceso controlado (determinista) se aplica en tecnologías donde los dispositivos se turnan para acceder al medio.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "14",
+    "question": "¿Cuál de las siguientes es una característica de la subcapa LLC?",
+    "options": [
+      "Proporciona la delimitación de datos según los requisitos de señalización física del medio.",
+      "Proporciona el direccionamiento lógico requerido que identifica el dispositivo.",
+      "Coloca en la trama información que permite que varios protocolos de capa 3 utilicen la misma interfaz y los mismos medios de red.",
+      "Define los procesos de software que proporcionan servicios a la capa física."
+    ],
+    "answer": [
+      "Coloca en la trama información que permite que varios protocolos de capa 3 utilicen la misma interfaz y los mismos medios de red."
+    ],
+    "explanation": "El control de enlace lógico (LLC) define los procesos de software que proporcionan servicios a los protocolos de capa de red. El LLC coloca información en la trama e identifica qué protocolo de capa de red se utiliza para ella. Esta información permite que varios protocolos de capa 3, tales como IPv4 e IPv6, utilicen la misma interfaz y los mismos medios de red.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "15",
+    "question": "¿Qué tres partes básicas son comunes a todos los tipos de trama admitidos por la capa de enlace de datos? (Escoja tres opciones).",
+    "options": [
+      "data",
+      "MTU size",
+      "type field",
+      "Valor CRC",
+      "header",
+      "trailer"
+    ],
+    "answer": [
+      "data",
+      "header",
+      "trailer"
+    ],
+    "explanation": "La capa de enlace de datos implica una comunicación de NIC a NIC dentro de la misma red. Si bien existen muchos protocolos de capa de enlace de datos diferentes que describen las tramas de la capa de enlace de datos, cada tipo de trama tiene tres partes básicas:\nHeader\nData\nTrailer",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "16",
+    "question": "Consulte la ilustración. ¿Cuál es la dirección MAC de destino de la trama de Ethernet al salir del servidor web si el destino final es la PC1?",
+    "options": [
+      "00-60-2F-3A-07-BB",
+      "00-60-2F-3A-07-CC",
+      "00-60-2F-3A-07-AA",
+      "00-60-2F-3A-07-DD"
+    ],
+    "answer": [
+      "00-60-2F-3A-07-CC"
+    ],
+    "explanation": "La dirección MAC de destino se utiliza para la entrega local de tramas de Ethernet. La dirección MAC (capa 2) cambia en cada segmento de red a lo largo de la ruta. Cuando la trama sale del servidor web, se entrega utilizando la dirección MAC del gateway predeterminado.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "17",
+    "question": "Un switch de capa 2 se utiliza para conmutar las tramas entrantes desde un puerto 1000BASE-T a un puerto conectado a una red 100Base-T. ¿Qué método de almacenamiento en búfer de memoria sería el más adecuado para esta tarea?",
+    "options": [
+      "Almacenamiento en búfer basado en puerto",
+      "Almacenamiento en búfer de caché de nivel 1",
+      "Almacenamiento en búfer de configuración fija",
+      "Almacenamiento en búfer de memoria compartida"
+    ],
+    "answer": [
+      "Almacenamiento en búfer de memoria compartida"
+    ],
+    "explanation": "Mediante el almacenamiento en búfer de memoria compartida, la cantidad de tramas almacenadas en el búfer solo se encuentra limitada por el tamaño del búfer de memoria en su totalidad y no se limita al búfer de un solo puerto. Esto permite la transmisión de tramas más amplias y que se descarte una menor cantidad de ellas. Esto es importante para la conmutación asimétrica, la cual se aplica a esta situación, donde las tramas se intercambian entre puertos con distintas velocidades. Con el almacenamiento en búfer de memoria basado en puerto, las tramas se almacenan en colas vinculadas a puertos de entrada y de salida específicos, lo que permite que una única trama retrase la transmisión de todas las tramas en la memoria debido a un puerto de destino ocupado. La memoria caché de nivel 1 es la que se utiliza en las CPU. La configuración fija se refiere a la disposición de los puertos en el hardware del switch.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "18",
+    "question": "¿Cuáles de los siguientes son dos ejemplos de switching por método de corte? Elija dos opciones.",
+    "options": [
+      "Switching de almacenamiento y envío",
+      "Switching CRC",
+      "Switching QOS",
+      "Switching de envío rápido",
+      "Switching libre de fragmentos"
+    ],
+    "answer": [
+      "Switching de envío rápido",
+      "Switching libre de fragmentos"
+    ],
+    "explanation": "El switching de almacenamiento y envío acepta la trama completa y realiza una verificación de errores con la CRC antes de reenviarla. A menudo, este método se requiere para el análisis de QOS. El método de envío rápido y el método libre de fragmentos son variaciones del switching por método de corte, en el que el switch solamente recibe parte de la trama antes de comenzar a reenviarla.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "19",
+    "question": "¿En qué método de reenvío de tramas se recibe la trama completa y se realiza una comprobación de CRC para detectar errores antes de reenviarla?",
+    "options": [
+      "Switching libre de fragmentos",
+      "Switching de almacenamiento y envío",
+      "Switching por método de corte",
+      "Switching de envío rápido"
+    ],
+    "answer": [
+      "Switching de almacenamiento y envío"
+    ],
+    "explanation": "El switching de envío rápido y el switching libre de fragmentos son variaciones del switching por método de corte, que comienza a reenviar la trama antes de recibirla por completo.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "20",
+    "question": "¿Cuál es el propósito del campo FCS en una trama?",
+    "options": [
+      "Verificar la dirección lógica del nodo emisor.",
+      "Obtener la dirección MAC del nodo emisor.",
+      "Determinar si ocurrieron errores durante la transmisión y recepción.",
+      "Calcular el encabezado CRC para el campo de datos."
+    ],
+    "answer": [
+      "Determinar si ocurrieron errores durante la transmisión y recepción."
+    ],
+    "explanation": "En una trama, el campo FCS se utiliza para detectar cualquier error en la transmisión y la recepción de una trama. Esto se hace al comparar el valor de CRC dentro de la trama con un valor de CRC computado de la trama. Si los dos valores no coinciden, se descarta la trama.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "21",
+    "question": "Un administrador de red conecta dos switches modernos mediante un cable de conexión directa. Los switches son nuevos y nunca se configuraron. ¿Cuáles son las tres afirmaciones correctas sobre el resultado final de la conexión? (Elija tres).",
+    "options": [
+      "La conexión no será posible a menos que el administrador reemplace el cable por un cable de conexión cruzada.",
+      "La capacidad dúplex se debe configurar manualmente porque no puede negociarse.",
+      "El enlace entre los switches funcionará como full-duplex.",
+      "El enlace entre los switches funcionará a la máxima velocidad que admitan ambos switches.",
+      "Si ambos switches admiten velocidades diferentes, cada switch funcionará a su propia velocidad máxima.",
+      "La característica MDIX automática configurará las interfaces, por lo que no se necesita un cable de conexión cruzada."
+    ],
+    "answer": [
+      "El enlace entre los switches funcionará como full-duplex.",
+      "El enlace entre los switches funcionará a la máxima velocidad que admitan ambos switches.",
+      "La característica MDIX automática configurará las interfaces, por lo que no se necesita un cable de conexión cruzada."
+    ],
+    "explanation": "Los switches modernos pueden negociar el funcionamiento en modo full-duplex si ambos switches tienen esa capacidad. Negocian funcionar con la velocidad más alta posible, y la característica MDIX automática está habilitada de manera predeterminada, por lo que no es necesario un cambio de cable.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "22",
+    "question": "¿Qué ventaja posee el método de switching de almacenamiento y reenvío en comparación con el método de switching por método de corte?",
+    "options": [
+      "Reenvío de tramas más rápido",
+      "Reenvío de tramas utilizando la información de IPv4 de capa 3 y 4",
+      "Detección de colisión",
+      "Verificación de errores de la trama"
+    ],
+    "answer": [
+      "Verificación de errores de la trama"
+    ],
+    "explanation": "Un switch que utiliza el método de switching de almacenamiento y reenvío realiza una verificación de errores en una trama entrante comparando el valor de FCS con sus propios cálculos de FCS después de recibir la trama completa. En comparación, un switch que usa el switching por método de corte toma rápidas decisiones de reenvío e inicia el proceso de reenvío sin esperar la recepción de la trama completa. Por ende, un switch que usa el switching por método de corte puede enviar tramas no válidas a la red. El rendimiento del switching de almacenamiento y envío es más lento en comparación con el rendimiento del switching por método de corte. El dispositivo emisor controla la detección de colisiones. El switching de almacenamiento y reenvío no utiliza la información de IPv4 de capa 3 y 4 para sus decisiones de reenvío.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "23",
+    "question": "¿Cuál de los siguientes métodos de switching utiliza el valor CRC de una trama?",
+    "options": [
+      "Almacenamiento y envío",
+      "Envío rápido",
+      "Libre de fragmentos",
+      "Método de corte"
+    ],
+    "answer": [
+      "Almacenamiento y envío"
+    ],
+    "explanation": "Cuando se utiliza el método de switching de almacenamiento y envío, el switch recibe la trama completa antes de reenviarla al destino. La porción de comprobación cíclica de redundancia (CRC) del tráiler se utiliza para determinar si la trama se modificó durante el tránsito. En cambio, un switch por método de corte reenvía la trama una vez que se lee la dirección de capa 2 de destino. Dos tipos de switching por método de corte son el método de envío rápido y el método libre de fragmentos.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "24",
+    "question": "¿Cuáles de las siguientes son dos acciones que realiza un switch Cisco? Elija dos opciones.",
+    "options": [
+      "Uso de la tabla de direcciones MAC para enviar tramas por medio de la dirección MAC de destino",
+      "Reenvío de tramas con direcciones IP de destino desconocidas al gateway predeterminado",
+      "Armado de una tabla de routing basada en la primera dirección IP en el encabezado de la trama",
+      "Uso de la dirección MAC de origen de las tramas para armar y mantener una tabla de direcciones MAC",
+      "Revisión de la dirección MAC de destino para agregar nuevas entradas a la tabla de direcciones MAC"
+    ],
+    "answer": [
+      "Uso de la tabla de direcciones MAC para enviar tramas por medio de la dirección MAC de destino",
+      "Uso de la dirección MAC de origen de las tramas para armar y mantener una tabla de direcciones MAC"
+    ],
+    "explanation": "Las acciones importantes que realiza un switch son las siguientes:\nCuando llega una trama, el switch examina la dirección de origen de capa 2 para armar y mantener la tabla de direcciones MAC de capa 2.\nExamina la dirección de destino de capa 2 para determinar cómo reenviar la trama. Cuando la dirección de destino se encuentra en la tabla de direcciones MAC, la trama se envía por un puerto específico. Cuando la dirección es desconocida, la trama se envía a todos los puertos que tienen dispositivos conectados a esa red.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "25",
+    "question": "¿Qué es la función Auto-MDIX?",
+    "options": [
+      "Permite a un dispositivo configurar automáticamente una interfaz para utilizar un cable directo o cruzado.",
+      "Permite que un dispositivo configure automáticamente la velocidad de su interfaz.",
+      "Permite a un switch seleccionar dinámicamente el método de reenvío.",
+      "Permite a un dispositivo configurar automáticamente los ajustes dúplex de un segmento."
+    ],
+    "answer": [
+      "Permite a un dispositivo configurar automáticamente una interfaz para utilizar un cable directo o cruzado."
+    ],
+    "explanation": "La función Auto-MDIX permite al dispositivo configurar su puerto de red de acuerdo con el tipo de cable que se utiliza (directo o cruzado) y el tipo de dispositivo que está conectado a ese puerto.Cuando un puerto de un switch está configurado con Auto-MDIX, este switch se puede conectar a otro switch mediante el uso de un cable directo o un cable cruzado.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "26",
+    "question": "¿Cuál es una dirección MAC multicast?",
+    "options": [
+      "FF-FF-FF-FF-FF-FF",
+      "5C-26-0A-4B-19-3E",
+      "00-26-0F-4B-00-3E",
+      "01-00-5E-00-00-03"
+    ],
+    "answer": [
+      "01-00-5E-00-00-03"
+    ],
+    "explanation": "Las direcciones MAC multicast comienzan con el valor especial 01-00-5E.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "27",
+    "question": "Consulte la ilustración. ¿Cuál es el problema con la terminación que se muestra?",
+    "options": [
+      "No se debería haber quitado la malla de cobre tejida.",
+      "Se está utilizando el tipo de conector incorrecto.",
+      "La longitud de la parte sin trenzar de cada cable es demasiado larga.",
+      "Los cables son demasiado gruesos para el conector que se utiliza."
+    ],
+    "answer": [
+      "La longitud de la parte sin trenzar de cada cable es demasiado larga."
+    ],
+    "explanation": "uando se realiza la terminación de un cable con un conector RJ-45, es importante asegurar que los cables sin trenzar no sean demasiado largos y que el revestimiento de plástico flexible que rodea los cables esté engarzado, es decir, que no haya hilos desnudos. No se debe ver ninguno de los cables de color desde la base del conector.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "28",
+    "question": "Consulte la ilustración. La PC está conectada al puerto de consola del switch. Todas las demás conexiones se realizan con enlaces FastEthernet. ¿Qué tipos de cables UTP se pueden utilizar para conectar los dispositivos?",
+    "options": [
+      "1: cruzado; 2: directo; 3: de consola (rollover)",
+      "1: de consola (rollover); 2: cruzado; 3: directo",
+      "1: cruzado; 2: de consola (rollover); 3: directo",
+      "1: de consola (rollover); 2: directo; 3: cruzado"
+    ],
+    "answer": [
+      "1: de consola (rollover); 2: directo; 3: cruzado"
+    ],
+    "explanation": "Por lo general, se utiliza un cable directo para interconectar un host con un switch y un switch con un router. Los cables cruzados se utilizan para interconectar dispositivos similares, como un switch con un switch, un host con un host o un router con un router. Si un switch tuviera funcionalidad MDIX, se podría utilizar un cable cruzado para conectar el switch al router; sin embargo, esa opción no está disponible. Los cables de consola (rollover) se utilizan para conectarse al puerto de consola de un router o de un switch.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "29",
+    "question": "Abra la actividad de PT. Complete las instrucciones de la actividad y luego responda la pregunta.",
+    "options": [
+      "Fa0/1",
+      "Fa0/5",
+      "Fa0/9",
+      "Fa0/11"
+    ],
+    "answer": [
+      "Fa0/11"
+    ],
+    "explanation": "La ejecución del comando i pconfig /all desde el símbolo del sistema PC0 muestra la dirección IPv4 y la dirección MAC. Cuando se hace ping a la dirección IPv4 10.1.1.5 desde PC0, el switch almacena la dirección MAC de origen (desde PC0) junto con el puerto al que está conectado PC0. Cuando se recibe la respuesta de destino, el switch toma la dirección MAC de destino y compara con las direcciones MAC almacenadas en la tabla de direcciones MAC. La ejecucion comando show mac-address-table en la aplicación Terminal de PC0 muestra dos entradas dinámicas de direcciones MAC. La dirección MAC y la entrada de puerto que no pertenecen a PC0 deben ser la dirección MAC y el puerto del destino con la dirección IPv4 10.1.1.5.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "30",
+    "question": "¿Qué significa el término «atenuación» en la comunicación de datos?",
+    "options": [
+      "fuga de señales de un par de cables a otro",
+      "pérdida de intensidad de la señal a medida que aumenta la distancia",
+      "fortalecimiento de una señal mediante un dispositivo de red",
+      "tiempo para que una señal llegue a su destino"
+    ],
+    "answer": [
+      "pérdida de intensidad de la señal a medida que aumenta la distancia"
+    ],
+    "explanation": "Los datos se transmiten en cables de cobre como impulsos eléctricos. Un detector en la interfaz de red de un dispositivo de destino debe recibir una señal que pueda decodificarse exitosamente para que coincida con la señal enviada. No obstante, cuanto más lejos viaja una señal, más se deteriora. Esto se denomina atenuación de señal.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "31",
+    "question": "¿Qué hace que la fibra sea preferible al cableado de cobre para la interconexión de edificios? (Escoja tres opciones).",
+    "options": [
+      "mayor potencial de ancho de banda",
+      "fácil de terminar",
+      "mayores distancias por cable",
+      "conexiones duraderas",
+      "menor costo de instalación",
+      "susceptibilidad limitada a EMI/RFI"
+    ],
+    "answer": [
+      "mayor potencial de ancho de banda",
+      "mayores distancias por cable",
+      "susceptibilidad limitada a EMI/RFI"
+    ],
+    "explanation": "Transmite de datos a través de distancias más extensas y a anchos de banda mayores que cualquier otro medio de red. A diferencia de los cables de cobre, el cable de fibra óptica puede transmitir señales con menos atenuación y es totalmente inmune a las EMI y RFI.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "32",
+    "question": "¿Qué término de capa física OSI describe la medida de la transferencia de bits a través de un medio durante un período de tiempo determinado?",
+    "options": [
+      "Ancho de banda",
+      "Capacidad de transferencia útil",
+      "Latencia",
+      "rendimiento"
+    ],
+    "answer": [
+      "rendimiento"
+    ],
+    "explanation": "",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "33",
+    "question": "¿Qué dos funciones se realizan en la subcapa LLC de la capa de enlace de datos OSI? (Escoja dos opciones).",
+    "options": [
+      "Permite que IPv4 e IPv6 utilicen la misma interfaz de red y medios.",
+      "Proporciona sincronización entre nodos de origen y de destino.",
+      "Integra varias tecnologías físicas.",
+      "Implementa un trailer para detectar errores de transmisión.",
+      "Agrega información de control de capa 2 a los datos de protocolo de red."
+    ],
+    "answer": [
+      "Permite que IPv4 e IPv6 utilicen la misma interfaz de red y medios.",
+      "Agrega información de control de capa 2 a los datos de protocolo de red."
+    ],
+    "explanation": "",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "34",
+    "question": "¿Qué acción se producirá si un switch recibe una trama y tiene la dirección MAC de origen en la tabla MAC?",
+    "options": [
+      "El switch comparte la entrada de la tabla de direcciones MAC con cualquier switch conectado.",
+      "El switch envía la trama a un router conectado porque la dirección MAC de destino no es local.",
+      "El switch no reenvía la trama.",
+      "El switch actualiza el temporizador en esa entrada."
+    ],
+    "answer": [
+      "El switch actualiza el temporizador en esa entrada."
+    ],
+    "explanation": "",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "35",
+    "question": "¿Qué acción se producirá si un host recibe un marco con una dirección MAC de destino que no reconoce?",
+    "options": [
+      "El host descartará la trama.",
+      "El host reenvía la trama a todos los demás hosts.",
+      "El host reenvía la trama al router.",
+      "El host envía la trama al switch para actualizar la tabla de direcciones MAC."
+    ],
+    "answer": [
+      "El host descartará la trama."
+    ],
+    "explanation": "",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "36",
+    "question": "Un administrador de redes mide la transferencia de bits a través de la red troncal de la compañía para una aplicación de base de datos de misión crítica. El administrador advierte que el rendimiento de la red está por debajo del ancho de banda esperado. ¿Cuáles son los tres factores que podrían afectar el rendimiento? Elija tres opciones.",
+    "options": [
+      "La cantidad de tráfico que cruza la red en el momento",
+      "La sofisticación del método de encapsulamiento aplicado a los datos",
+      "El tipo de tráfico que cruza la red",
+      "La latencia generada por la cantidad de dispositivos de red que atraviesan los datos",
+      "El ancho de banda de la conexión WAN a Internet",
+      "La confiabilidad de la infraestructura Gigabit Ethernet de la red troncal"
+    ],
+    "answer": [
+      "La cantidad de tráfico que cruza la red en el momento",
+      "El tipo de tráfico que cruza la red",
+      "La latencia generada por la cantidad de dispositivos de red que atraviesan los datos"
+    ],
+    "explanation": "En general, el rendimiento no coincide con el ancho de banda especificado de los enlaces físicos debido a varios factores. Estos factores incluyen la cantidad de tráfico, el tipo de tráfico y la latencia creada por los dispositivos de red que los datos deben atravesar.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "37",
+    "question": "¿Cuál es la función principal de la capa física en la transmisión de datos en la red?",
+    "options": [
+      "crear las señales que representan los bits en cada trama en el medio",
+      "controlar el acceso a los datos a los medios",
+      "proporcionar direccionamiento físico a los dispositivos",
+      "Determinar las mejores rutas para los paquetes a través de la red"
+    ],
+    "answer": [
+      "crear las señales que representan los bits en cada trama en el medio"
+    ],
+    "explanation": "La capa física de OSI proporciona los medios de transporte de los bits que conforman una trama a través de los medios de red. Esta capa acepta una trama completa de la capa de enlace de datos y la codifica en una serie de señales para poder transmitir al medio local.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "38",
+    "question": "¿Cuál de estas afirmaciones describe una topología en estrella extendida?",
+    "options": [
+      "Todos los dispositivos intermediarios y terminales se conectan entre sí en cadena.",
+      "Las terminales se conectan entre sí por medio de un bus que se conecta a un dispositivo intermediario central.",
+      "Las terminales se conectan a un dispositivo intermediario central que se conecta a otros dispositivos intermediarios centrales.",
+      "Cada terminal se conecta a su vecino respectivo por medio de un dispositivo intermediario."
+    ],
+    "answer": [
+      "Las terminales se conectan a un dispositivo intermediario central que se conecta a otros dispositivos intermediarios centrales."
+    ],
+    "explanation": "En una topología en estrella extendida, los dispositivos intermediarios centrales interconectan otras topologías en estrella.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "39",
+    "question": "¿Cuáles son las tres formas en que se utiliza el control de acceso a medios en redes? (Escoja tres opciones).",
+    "options": [
+      "El control de acceso a medios proporciona la colocación de tramas de datos en el medio.",
+      "El acceso basado en contención también se conoce como determinista.",
+      "Las redes con acceso controlado han reducido el rendimiento debido a colisiones de datos.",
+      "802.11 utiliza CSMA/CD.",
+      "Ethernet utiliza CSMA/CD.",
+      "Los protocolos en la capa de enlace de datos definen las reglas de acceso a los diferentes medios."
+    ],
+    "answer": [
+      "El control de acceso a medios proporciona la colocación de tramas de datos en el medio.",
+      "Ethernet utiliza CSMA/CD.",
+      "Los protocolos en la capa de enlace de datos definen las reglas de acceso a los diferentes medios."
+    ],
+    "explanation": "Las redes Ethernet cableadas utilizan CSMA/CD para controlar el acceso a medios. Las redes inalámbricas IEEE 802.11 utilizan CSMA/CA, un método similar. El control de acceso a medios define la forma en que los marcos de datos se colocan en los medios. El método de acceso controlado es determinista, no un acceso basado en contencion a las redes. Dado que cada dispositivo tiene su propio tiempo para usar el medio, las redes de acceso controlado como Token Ring heredado no tienen colisiones.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "40",
+    "question": "Durante el proceso de encapsulamiento, ¿qué ocurre en la capa de enlace de datos para una PC conectada a una red Ethernet?",
+    "options": [
+      "Se agrega la dirección lógica.",
+      "Se agrega la dirección física.",
+      "Se agrega una dirección IP.",
+      "Se agrega el número de puerto del proceso."
+    ],
+    "answer": [
+      "Se agrega la dirección física."
+    ],
+    "explanation": "La trama de Ethernet incluye las direcciones físicas de origen y de destino. El tráiler incluye un valor CRC en el campo de secuencia de verificación de trama para permitir que el dispositivo receptor determine si la trama se modificó (tiene errores) durante la transmisión.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "41",
+    "question": "¿Qué tres elementos están contenidos en un encabezado Ethernet y un trailer? (Escoja tres opciones).",
+    "options": [
+      "Dirección MAC de destino",
+      "información de comprobación de errores",
+      "Dirección IP de origen",
+      "Dirección IP de destino",
+      "Dirección MAC de origen"
+    ],
+    "answer": [
+      "Dirección MAC de destino",
+      "información de comprobación de errores",
+      "Dirección MAC de origen"
+    ],
+    "explanation": "Los encabezados de capa 2 contienen lo siguiente:\nIndicadores de inicio y terminación de trama que identifican los límites de inicio y terminación de la trama.\nDireccionamiento: para redes Ethernet, esta parte del encabezado contiene direcciones MAC de origen y destino\nEscriba el campo para indicar qué protocolo de capa 3 se está utilizando\nDetección de errores para determinar si la trama llegó sin error",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "42",
+    "question": "¿Cuál de las siguientes es la característica MDIX automática en un switch?",
+    "options": [
+      "La capacidad de activar o desactivar una interfaz de switch, según corresponda, si se detecta una conexión activa",
+      "La configuración automática de una interfaz para el funcionamiento a 10/100/1000 Mb/s",
+      "La configuración automática del funcionamiento full-duplex a través de un único cable Ethernet óptico o de cobre",
+      "La configuración automática de una interfaz para una conexión por cable cruzado o directo de Ethernet"
+    ],
+    "answer": [
+      "La configuración automática de una interfaz para una conexión por cable cruzado o directo de Ethernet"
+    ],
+    "explanation": "La función de MDIX automática permite que un switch utilice un cable cruzado o directo de Ethernet para conectarse a un dispositivo, independientemente del dispositivo que se encuentre en el otro extremo de la conexión.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "43",
+    "question": "¿Qué método de switching tiene el nivel de latencia más bajo?",
+    "options": [
+      "Libre de fragmentos",
+      "Envío rápido",
+      "Almacenamiento y envío",
+      "Método de corte"
+    ],
+    "answer": [
+      "Envío rápido"
+    ],
+    "explanation": "El switching de envío rápido comienza a reenviar la trama cuando lee la dirección MAC de destino, lo que tiene como resultado la latencia más baja. El método libre de fragmentos lee los primeros 64 bytes antes del reenvío. El método de almacenamiento de envío tiene la latencia más alta porque lee la trama completa antes de comenzar a reenviarla. Los métodos de envío rápido y libre de fragmentos son tipos de switching por método de corte.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "44",
+    "question": "Cuando se usa el método de switching de almacenamiento y envío, ¿qué parte de la trama de Ethernet se usa para realizar una verificación de errores?",
+    "options": [
+      "Dirección MAC de destino en el encabezado",
+      "CRC en el tráiler",
+      "Tipo de protocolo en el encabezado",
+      "Dirección MAC de origen en el encabezado"
+    ],
+    "answer": [
+      "CRC en el tráiler"
+    ],
+    "explanation": "La parte de comprobación cíclica de redundancia (CRC) del tráiler se usa para determinar si la trama se modificó durante el tránsito. Si se verifica la integridad de la trama, esta se reenvía. Si la integridad de la trama no se puede verificar, la trama se descarta.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "45",
+    "question": "¿Cuál de las siguientes es una ventaja de utilizar el switching por método de corte en lugar del switching por almacenamiento y envío?",
+    "options": [
+      "Proporciona la flexibilidad para admitir cualquier combinación de velocidades de Ethernet.",
+      "Tiene un impacto positivo en el ancho de banda debido a que se descarta la mayoría de las tramas no válidas.",
+      "Toma decisiones de envío rápido basadas en la dirección MAC de origen de la trama.",
+      "Tiene una latencia más baja, adecuada para aplicaciones informáticas de alto rendimiento."
+    ],
+    "answer": [
+      "Tiene una latencia más baja, adecuada para aplicaciones informáticas de alto rendimiento."
+    ],
+    "explanation": "El switching por método de corte brinda un switching de menor latencia para las tecnologías informáticas de alto rendimiento (HPC). El switching por método de corte permite que más tramas no válidas crucen la red en comparación con el switching por almacenamiento y envío. El switching por método de corte puede tomar una decisión de reenvío tan pronto como busque la dirección MAC de destino de la trama.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "47",
+    "question": "¿Qué tipo de regla de comunicación sería la mejor descripción de CSMA/CD?",
+    "options": [
+      "Método de acceso",
+      "Encapsulamiento del mensaje",
+      "Control del flujo",
+      "Codificación del mensaje"
+    ],
+    "answer": [
+      "Método de acceso"
+    ],
+    "explanation": "El acceso múltiple por detección de portadora con detección de colisiones (CSMA/CD) es el método de acceso que se utiliza con Ethernet. La regla de comunicación de método de acceso determina de qué forma puede un dispositivo de red ubicar una señal en la portadora. CSMA/CD determina dichas reglas en una red Ethernet, mientras que CSMA/CA lo hace en una LAN inalámbrica 802.11.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "48",
+    "question": "¿Cuáles son las dos afirmaciones que describen las funciones o características de la subcapa de control de enlace lógico en los estándares de Ethernet? Elija dos opciones.",
+    "options": [
+      "La capa de enlace de datos utiliza LLC para comunicarse con las capas superiores del paquete de protocolos.",
+      "El control de enlace lógico se implementa mediante software.",
+      "La subcapa LLC agrega un encabezado y un tráiler a los datos.",
+      "El control de enlace lógico está especificado en el estándar IEEE 802.3.",
+      "La subcapa LLC es responsable de la ubicación y la recuperación de tramas en los medios."
+    ],
+    "answer": [
+      "La capa de enlace de datos utiliza LLC para comunicarse con las capas superiores del paquete de protocolos.",
+      "El control de enlace lógico se implementa mediante software."
+    ],
+    "explanation": "El control de enlace lógico se implementa en el software y habilita la comunicación de la capa de enlace de datos con las capas superiores del paquete de protocolos. El control de enlace lógico está especificado en el estándar IEEE 802.2. IEEE 802.3 es un conjunto de estándares que definen los distintos tipos de Ethernet. La subcapa de control de acceso al medio (MAC) es responsable de la ubicación y la recuperación de tramas en los medios. Esta subcapa también es responsable de agregar un encabezado y un tráiler a la unidad de datos de protocolo (PDU) de la capa de red.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "49",
+    "question": "¿Qué término de capa física OSI describe el proceso por el cual una onda modifica otra onda?",
+    "options": [
+      "modulación",
+      "EIA/TIA",
+      "aire",
+      "IEEE"
+    ],
+    "answer": [
+      "modulación"
+    ],
+    "explanation": "",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "50",
+    "question": "¿Qué acción se producirá si un host recibe una trama con una dirección MAC de destino de FF:FF:FF:FF:FF:FF?",
+    "options": [
+      "El host envía la trama al switch para actualizar la tabla de direcciones MAC.",
+      "El host reenvía la trama al router.",
+      "El host reenvía la trama a todos los demás hosts.",
+      "El host procesará la trama."
+    ],
+    "answer": [
+      "El host procesará la trama."
+    ],
+    "explanation": "",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "51",
+    "question": "¿Qué término de capa física OSI describe el medio físico que utiliza la propagación de la luz?",
+    "options": [
+      "rendimiento real",
+      "latencia",
+      "throughput",
+      "Cable de fibra óptica"
+    ],
+    "answer": [
+      "Cable de fibra óptica"
+    ],
+    "explanation": "",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "53",
+    "question": "Que dos funciones se realizan en la subcapa MAC de la capa de enlace de datos OSI? (Escoja dos opciones)",
+    "options": [
+      "Coloca en la trama información que identifica qué protocolo de capa de red se utiliza para la trama.",
+      "Proporciona sincronización entre nodos de origen y de destino.",
+      "Agrega información de control de capa 2 a los datos de protocolo de red.",
+      "Implementa un trailer para detectar errores de transmisión.",
+      "Permite que IPv4 e IPv6 utilicen la misma interfaz de red y medios."
+    ],
+    "answer": [
+      "Proporciona sincronización entre nodos de origen y de destino.",
+      "Implementa un trailer para detectar errores de transmisión."
+    ],
+    "explanation": "",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "54",
+    "question": "¿Qué acción se producirá si un switch recibe una trama con la dirección MAC de destino FF:FF:FF:FF:FF:FF?",
+    "options": [
+      "El switch lo reenvía todos los puertos excepto el puerto de entrada.",
+      "El switch envía la trama a un router conectado porque la dirección MAC de destino no es local.",
+      "El switch actualiza el temporizador en esa entrada.",
+      "El switch no reenvía la trama."
+    ],
+    "answer": [
+      "El switch lo reenvía todos los puertos excepto el puerto de entrada."
+    ],
+    "explanation": "",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "55",
+    "question": "¿Qué declaración es verdadera sobre el método de acceso CSMA/CD que se utiliza en Ethernet?",
+    "options": [
+      "Todos los dispositivos de red deben escuchar antes de transmitir.",
+      "Cuando un dispositivo escucha una señal portadora y transmite, no se puede producir una colisión.",
+      "Los dispositivos involucrados en una colisión tienen prioridad para transmitir después del período de retroceso.",
+      "Una señal de interferencia hace que solo los dispositivos que causaron la colisión ejecuten un algoritmo de retroceso."
+    ],
+    "answer": [
+      "Todos los dispositivos de red deben escuchar antes de transmitir."
+    ],
+    "explanation": "La LAN Ethernet de topología de bus heredada utiliza CSMA/CD como protocolo de control de acceso a medios de red. Funciona detectando una colisión en el medio y retrocediendo (después de transmitir una señal de atasco) según sea necesario. Cuando un host desea transmitir un fotograma, escucha en el medio para comprobar si el medio está ocupado. Después de que detecta que nadie más está transmitiendo, el host comienza a transmitir el fotograma, también monitorea el nivel actual para detectar una colisión. Si detecta una colisión, transmite una señal especial de atasco para que todos los demás hosts puedan saber que hubo una colisión. El otro host recibirá esta señal de atasco y dejará de transmitir. Después de esto, ambos hosts entran en una fase de retroceso exponencial y reintentan la transmisión.",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "56",
+    "question": "¿Qué término de capa física OSI describe la capacidad a la que un medio puede transportar datos?",
+    "options": [
+      "Ancho de banda",
+      "aire",
+      "EIA/TIA",
+      "IEEE"
+    ],
+    "answer": [
+      "Ancho de banda"
+    ],
+    "explanation": "",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "57",
+    "question": "¿Qué término de capa física OSI describe la medida de datos utilizables transferidos durante un período determinado?",
+    "options": [
+      "aire",
+      "Cable de fibra óptica",
+      "goodput",
+      "Cable de cobre"
+    ],
+    "answer": [
+      "goodput"
+    ],
+    "explanation": "",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "58",
+    "question": "¿Qué término de capa física OSI describe la cantidad de tiempo, incluidos los retrasos, para que los datos viajen de un punto a otro?",
+    "options": [
+      "latencia",
+      "aire",
+      "Cable de fibra óptica",
+      "Cable de cobre"
+    ],
+    "answer": [
+      "latencia"
+    ],
+    "explanation": "",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "59",
+    "question": "¿Qué acción se producirá si un host recibe una trama con una dirección MAC de destino que no reconoce?",
+    "options": [
+      "El host responde al switch con su propia dirección IP.",
+      "El host descartará la trama.",
+      "El host reenvía la trama a todos los demás hosts.",
+      "El host devuelve la trama al switch."
+    ],
+    "answer": [
+      "El host descartará la trama."
+    ],
+    "explanation": "",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "60",
+    "question": "¿Qué término de capa física OSI describe el medio físico para las transmisiones de microondas?",
+    "options": [
+      "Rendimiento real",
+      "Aire",
+      "Throughput",
+      "Latencia"
+    ],
+    "answer": [
+      "Aire"
+    ],
+    "explanation": "",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "61",
+    "question": "¿Qué término de capa física OSI describe el medio físico que utiliza pulsos eléctricos?",
+    "options": [
+      "Cable de cobre",
+      "aire",
+      "Cable de fibra óptica",
+      "goodput"
+    ],
+    "answer": [
+      "Cable de cobre"
+    ],
+    "explanation": "",
+    "source": "modulos_4_7.html"
+  },
+  {
+    "id": "1",
+    "question": "Una PC puede tener acceso a los dispositivos en la misma red, pero no puede tener acceso a los dispositivos en otras redes. ¿Cuál es la causa probable de este problema?",
+    "options": [
+      "La PC tiene una máscara de subred incorrecta.",
+      "La dirección de gateway predeterminado de la PC no es válida.",
+      "El cable no está conectado correctamente a la NIC.",
+      "La dirección IP de la PC no es válida."
+    ],
+    "answer": [
+      "La dirección de gateway predeterminado de la PC no es válida."
+    ],
+    "explanation": "El gateway predeterminado es la dirección del dispositivo que usa un host para acceder a Internet o a otra red. Si falta el gateway predeterminado o este es incorrecto, el host no se puede comunicar fuera de la red local. El cable de red y las demás partes de la configuración IP funcionan, ya que el host puede tener acceso a los otros hosts de la red local.",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "2",
+    "question": "¿Cuál de estas afirmaciones describe una característica del Protocolo IP?",
+    "options": [
+      "La encapsulación IP se modifica en función de los medios de red.",
+      "IP utiliza protocolos de capa 2 para el control de errores de transmisión.",
+      "Las direcciones MAC se utilizan durante la encapsulación de paquetes IP.",
+      "IP utiliza los servicios de capa superior para manejar situaciones de paquetes faltantes o fuera de orden."
+    ],
+    "answer": [
+      "IP utiliza los servicios de capa superior para manejar situaciones de paquetes faltantes o fuera de orden."
+    ],
+    "explanation": "El protocolo IP es un protocolo sin conexión, considerado poco fiable en términos de entrega extremo a extremo. No proporciona control de errores en los casos en que los paquetes de recepción están fuera de orden o en los casos de paquetes faltantes. Se basa en servicios de capa superior, como TCP, para resolver estos problemas.",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "3",
+    "question": "¿Por qué no se necesita NAT en IPv6?",
+    "options": [
+      "Cualquier host o usuario puede obtener una dirección de red IPv6 pública porque la cantidad de direcciones IPv6 disponibles es extremadamente grande.",
+      "Se solucionan los problemas de conectividad de extremo a extremo causados por NAT debido a que el número de rutas aumenta con la cantidad de nodos conectados a Internet.",
+      "Dado que IPv6 cuenta con seguridad integrada, no hay necesidad de ocultar las direcciones IPv6 de las redes internas.",
+      "Se solucionan los problemas producidos por aplicaciones NAT debido a que el encabezado de IPv6 mejora el manejo de los paquetes por parte de los routers intermediarios."
+    ],
+    "answer": [
+      "Cualquier host o usuario puede obtener una dirección de red IPv6 pública porque la cantidad de direcciones IPv6 disponibles es extremadamente grande."
+    ],
+    "explanation": "La gran cantidad de direcciones IPv6 públicas elimina la necesidad de NAT. Tanto los sitios de las empresas más grandes como los de unidades domésticas pueden obtener direcciones de red IPv6 públicas. Esto evita algunos de los problemas de aplicaciones debidos a NAT que afectan a las aplicaciones que requieren conectividad de extremo a extremo.",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "4",
+    "question": "¿Cuál de estos parámetros utiliza el router para elegir la ruta hacia el destino cuando existen varias rutas disponibles?",
+    "options": [
+      "El valor de métrica más alto que se asocia a la red de destino",
+      "La dirección IP de gateway más baja para llegar a la red de destino",
+      "La dirección IP de gateway más alta para llegar a la red de destino",
+      "El valor de métrica más bajo que se asocia a la red de destino"
+    ],
+    "answer": [
+      "El valor de métrica más bajo que se asocia a la red de destino"
+    ],
+    "explanation": "Cuando un paquete llega a la interfaz del router, este examina el encabezado para determinar la red de destino. Si hay una ruta para la red de destino en la tabla de enrutamiento, el router reenvía el paquete utilizando esa información. Si hay dos o más rutas posibles hacia el mismo destino, se utiliza la métrica para decidir qué ruta aparece en la tabla de enrutamiento. Cuanto menor es la métrica, mejor es la ruta.",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "5",
+    "question": "¿Cuáles de los siguientes son dos servicios que proporciona la capa de red OSI? Elija dos opciones.",
+    "options": [
+      "Encapsulamiento de PDU de la capa de transporte",
+      "Colocación de tramas en los medios",
+      "Detección de colisiones",
+      "Routing de paquetes hacia el destino",
+      "Detección de errores"
+    ],
+    "answer": [
+      "Encapsulamiento de PDU de la capa de transporte",
+      "Routing de paquetes hacia el destino"
+    ],
+    "explanation": "La capa de red OSI proporciona varios servicios que permiten la comunicación entre dispositivos:\nDireccionamiento\nEncapsulamiento\nRouting\nDesencapsulamiento\nLa detección de errores, la colocación de datos en el medio y la detección de colisiones son funciones de la capa de enlace de datos.",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "6",
+    "question": "¿Cuál de las siguientes es una característica básica del protocolo IP?",
+    "options": [
+      "Distribución completa segura",
+      "Dependencia de los medios",
+      "Sin conexión",
+      "Segmentación de los datos de usuario"
+    ],
+    "answer": [
+      "Sin conexión"
+    ],
+    "explanation": "El protocolo de Internet (IP) es un protocolo de capa de red que no requiere ningún intercambio inicial de información de control para establecer una conexión completa antes de reenviar los paquetes. Por lo tanto, IP es un protocolo sin conexión y no proporciona una distribución completa por sí mismo. IP es independiente de los medios. La segmentación de los datos de usuario es un servicio que se proporciona en la capa de transporte.",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "7",
+    "question": "¿Cuál es el campo de encabezado IPv4 que identifica el protocolo de capa superior transportado en el paquete?",
+    "options": [
+      "Servicios diferenciados",
+      "Protocolo",
+      "Identificación",
+      "Versión"
+    ],
+    "answer": [
+      "Protocolo"
+    ],
+    "explanation": "El campo de protocolo del encabezado IP es el que identifica el protocolo de capa superior que se transporta en el paquete. El campo de versión identifica la versión de IP. El campo de servicios diferenciados se utiliza para establecer la prioridad del paquete. El campo de identificación se utiliza para reordenar los paquetes fragmentados.",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "9",
+    "question": "¿Qué información proporciona la prueba de loopback?",
+    "options": [
+      "El cable Ethernet funciona correctamente.",
+      "DHCP funciona correctamente.",
+      "El dispositivo tiene conectividad de extremo a extremo.",
+      "El dispositivo tiene la dirección IP correcta en la red.",
+      "El stack de TCP/IP del dispositivo funciona correctamente."
+    ],
+    "answer": [
+      "El stack de TCP/IP del dispositivo funciona correctamente."
+    ],
+    "explanation": "Dado que la prueba de loopback envía paquetes de vuelta al dispositivo host, no proporciona información sobre la conectividad de red a otros hosts. La prueba de loopback verifica que la NIC del host, los controladores y el stack de TCP/IP funcionen.",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "10",
+    "question": "¿Cuál de estas afirmaciones describe la función del protocolo de resolución de direcciones?",
+    "options": [
+      "El protocolo ARP se utiliza para descubrir la dirección IP de cualquier host en la red local.",
+      "El protocolo ARP se utiliza para descubrir la dirección MAC de cualquier host en una red diferente.",
+      "El protocolo ARP se utiliza para descubrir la dirección IP de cualquier host en una red diferente.",
+      "El protocolo ARP se utiliza para descubrir la dirección MAC de cualquier host en la red local."
+    ],
+    "answer": [
+      "El protocolo ARP se utiliza para descubrir la dirección MAC de cualquier host en la red local."
+    ],
+    "explanation": "Cuando una PC desea enviar datos por la red, siempre conoce la dirección IP del destino. Sin embargo, también necesita descubrir la dirección MAC del destino. ARP es el protocolo que se utiliza para descubrir la dirección MAC de un host que pertenece a la misma red.",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "11",
+    "question": "¿Qué dirección de destino se utiliza en un marco de solicitud ARP?",
+    "options": [
+      "FFFF.FFFF.FFFF",
+      "255.255.255.255",
+      "la dirección física del host de destino",
+      "0.0.0.0",
+      "AAAA.AAAA.AAAA"
+    ],
+    "answer": [
+      "FFFF.FFFF.FFFF"
+    ],
+    "explanation": "El propósito de una solicitud ARP es encontrar la dirección MAC del host de destino en una LAN Ethernet. El proceso ARP envía una difusión de Capa 2 a todos los dispositivos de la LAN Ethernet. La trama contiene la dirección IP del destino y la dirección MAC de difusión, FFFF.FF.FFFF. El host con la dirección IP que coincide con la dirección IP de la solicitud ARP responderá con un marco de unidifusión que incluye la dirección MAC del host. Por lo tanto, el host de envío original obtendrá el par de direcciones IP y MAC de destino para continuar el proceso de encapsulación para la transmisión de datos.",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "12",
+    "question": "¿Qué dos tipos de mensajes IPv6 se utilizan en lugar de ARP para la resolución de direcciones?",
+    "options": [
+      "Solicitud Echo",
+      "Echo ICMP.",
+      "Anycast",
+      "Anuncio de vecino (NA)",
+      "Solicitud de vecino (NS)",
+      "Broadcast"
+    ],
+    "answer": [
+      "Anuncio de vecino (NA)",
+      "Solicitud de vecino (NS)"
+    ],
+    "explanation": "IPv6 no utiliza ARP. En su lugar, la detección de vecinos usa mensajes de solicitud y anuncio de vecinos del ICMPv6.",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "13",
+    "question": "¿Cuál es el objetivo de un ataque de suplantación de ARP?",
+    "options": [
+      "Abrumar a los hosts de la red con solicitudes ARP.",
+      "Asociar direcciones IP con direcciones MAC incorrectas.",
+      "Inundar la red con transmisiones de respuesta de ARP.",
+      "Llenar las tablas de direcciones MAC del switch con direcciones falsas."
+    ],
+    "answer": [
+      "Asociar direcciones IP con direcciones MAC incorrectas."
+    ],
+    "explanation": "En un ataque de suplantación de ARP, un host malicioso intercepta las solicitudes ARP y les responde de forma tal que los hosts de la red asignen una dirección IP a la dirección MAC del host malicioso.",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "14",
+    "question": "Consulte la exhibición. La PC1 intenta conectarse a Servidor_de_archivos1 y envía una solicitud de ARP para obtener una dirección MAC de destino. ¿Qué dirección MAC recibe la PC1 en la respuesta de ARP?",
+    "options": [
+      "La dirección MAC del S1",
+      "La dirección MAC de la interfaz G0/0 del R1",
+      "La dirección MAC del S2",
+      "La dirección MAC de la interfaz G0/0 del R2",
+      "La dirección MAC del Servidor_de_archivos1"
+    ],
+    "answer": [
+      "La dirección MAC de la interfaz G0/0 del R1"
+    ],
+    "explanation": "La PC1 debe tener una dirección MAC para utilizarla como dirección de capa 2 de destino. La PC1 enviará una solicitud de ARP como difusión y R1 devolverá una respuesta de ARP con su dirección MAC de interfaz G0/0. La PC1, luego, puede reenviar el paquete a la dirección MAC del gateway predeterminado, R1.",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "15",
+    "question": "¿Dónde se mantienen las asignaciones de direcciones IPv4 a direcciones Ethernet de capa 2 en una computadora host?",
+    "options": [
+      "Caché ARP",
+      "Tabla de vecinos",
+      "Tabla de direcciones MAC",
+      "Tabla de routing"
+    ],
+    "answer": [
+      "Caché ARP"
+    ],
+    "explanation": "La caché ARP se usa para almacenar las direcciones IPv4 y las direcciones Ethernet físicas o MAC a las que se asignan las direcciones IPv4. Las asignaciones incorrectas de direcciones IP a direcciones MAC pueden provocar la pérdida de la conectividad de extremo a extremo.",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "16",
+    "question": "¿Qué información importante examina un dispositivo de capa 2 en el encabezado de la trama de Ethernet para continuar con el reenvío de los datos?",
+    "options": [
+      "Tipo de Ethernet",
+      "Dirección IP de origen",
+      "Dirección MAC de origen",
+      "Dirección IP de destino",
+      "Dirección MAC de destino"
+    ],
+    "answer": [
+      "Dirección MAC de destino"
+    ],
+    "explanation": "El dispositivo de capa 2, como un switch, utiliza la dirección MAC de destino para determinar qué ruta (interfaz o puerto) se debe utilizar para enviar los datos hacia el dispositivo de destino.",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "21",
+    "question": "¿Cuáles de las siguientes son dos funciones de la NVRAM? Elija dos opciones.",
+    "options": [
+      "Almacenar el archivo de configuración de inicio.",
+      "Contener el archivo de configuración en ejecución.",
+      "Almacenar la tabla de routing.",
+      "Retener el contenido cuando se corta la energía.",
+      "Almacenar la tabla ARP."
+    ],
+    "answer": [
+      "Almacenar el archivo de configuración de inicio.",
+      "Retener el contenido cuando se corta la energía."
+    ],
+    "explanation": "La NVRAM proporciona almacenamiento permanente en la memoria, por lo que el archivo de configuración de inicio se conserva aunque se corte la energía del router.",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "22",
+    "question": "Un router arranca e ingresa al modo de configuración. ¿Por qué razón?",
+    "options": [
+      "Cisco IOS no está en la memoria flash.",
+      "El proceso POST ha detectado un error de hardware.",
+      "Falta el archivo de configuración en NVRAM.",
+      "La imagen del IOS está dañada."
+    ],
+    "answer": [
+      "Falta el archivo de configuración en NVRAM."
+    ],
+    "explanation": "Si un router no puede localizar el archivo startup-config en NVRAM, entrará en modo de configuración para permitir que la configuración se introduzca desde el dispositivo de consola.",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "23",
+    "question": "El comando de configuración global ip default-gateway 172.16.100.1 se aplica a un switch. ¿Cuál es el efecto de este comando?",
+    "options": [
+      "El switch puede comunicarse con otros hosts de la red 172.16.100.0.",
+      "El switch está limitado a enviar y recibir tramas desde y hacia la puerta de enlace 172.16.100.1.",
+      "El switch se puede administrar de forma remota desde un host en otra red.",
+      "El switch tendrá una interfaz de administración con la dirección 172.16.100.1."
+    ],
+    "answer": [
+      "El switch se puede administrar de forma remota desde un host en otra red."
+    ],
+    "explanation": "Normalmente, una dirección de puerta de enlace predeterminada se configura en todos los dispositivos para permitirles comunicarse más allá de su red local. En un switch, esto se logra mediante el comando ip default-gateway ip address.",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "25",
+    "question": "¿Cuáles son los tres comandos que se utilizan para configurar el acceso seguro a un router mediante una conexión a la interfaz de consola? Elija tres opciones.",
+    "options": [
+      "login",
+      "password cisco",
+      "line vty 0 4",
+      "line console 0",
+      "interface fastethernet 0/0",
+      "enable secret cisco"
+    ],
+    "answer": [
+      "login",
+      "password cisco",
+      "line console 0"
+    ],
+    "explanation": "Los tres comandos que se necesitan para proteger con contraseña el puerto de consola son los siguientes:\nline console 0\npassword cisco\nlogin\nEl comando interface fastethernet 0/0 se suele utilizar para acceder al modo de configuración que se utiliza para aplicar parámetros específicos, como la dirección IP, al puerto Fa0/0. El comando line vty 0 4 se utiliza para acceder al modo de configuración para Telnet. Los parámetros 0 y 4 especifican los puertos de 0 a 4 o un máximo de cinco conexiones Telnet simultáneas. El comando enable secret se utiliza para aplicar una contraseña utilizada en el router y acceder al modo privilegiado.",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "26",
+    "question": "Consulte la ilustración. Considere la configuración de dirección IP que se muestra para la PC1. ¿Cuál de las siguientes es una descripción de la dirección de gateway predeterminado?",
+    "options": [
+      "Es la dirección IP de la interfaz del Router1 que conecta la compañía a Internet.",
+      "Es la dirección IP del Switch1 que conecta la PC1 otros dispositivos en la misma LAN.",
+      "Es la dirección IP de la interfaz del Router1 que conecta la LAN de la PC1 al router1.",
+      "Es la dirección IP del dispositivo de red ISP ubicado en la nube."
+    ],
+    "answer": [
+      "Es la dirección IP de la interfaz del Router1 que conecta la LAN de la PC1 al router1."
+    ],
+    "explanation": "El gateway predeterminado se utiliza para enrutar paquetes destinados a redes remotas. La dirección IP del gateway predeterminado es la dirección del primer dispositivo de capa 3 (la interfaz del router) que se conecta a la misma red.",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "27",
+    "question": "¿Cuál es el efecto de usar el comando Router# copy running-config startup-config en un router?",
+    "options": [
+      "El contenido de ROM cambiará.",
+      "El contenido de NVRAM cambiará.",
+      "El contenido de flash cambiará.",
+      "El contenido de la RAM cambiará."
+    ],
+    "answer": [
+      "El contenido de NVRAM cambiará."
+    ],
+    "explanation": "El comando copy running-config startup-config copia el archivo running-configuration de RAM en NVRAM y lo guarda como archivo startup-configuration. Dado que la NVRAM es memoria no volátil, podrá conservar los detalles de configuración cuando el router esté apagado.",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "28",
+    "question": "¿Qué sucede si se configura de forma incorrecta la dirección de gateway predeterminado en un host?",
+    "options": [
+      "El host no puede comunicarse con hosts en otras redes.",
+      "El host no puede comunicarse con otros hosts en la red local.",
+      "El switch no reenvía paquetes iniciados por el host.",
+      "Un ping del host a 127.0.0.1 no se realizaría en forma correcta.",
+      "El host debe utilizar el protocolo ARP para determinar la dirección de gateway predeterminado correcta."
+    ],
+    "answer": [
+      "El host no puede comunicarse con hosts en otras redes."
+    ],
+    "explanation": "Cuando un host necesita enviar un mensaje a otro host ubicado en la misma red, puede reenviar el mensaje de forma directa. Sin embargo, cuando un host necesita enviar un mensaje a una red remota, debe utilizar el router, también conocido como “gateway predeterminado”. Esto se debe a que la dirección de la trama de enlace de datos del host remoto de destino no se puede utilizar directamente. En lugar de esto, se debe enviar el paquete IP al router (gateway predeterminado), y el router reenvía el paquete al destino. Por lo tanto, si el gateway predeterminado no se configura correctamente, el host puede comunicarse con otros hosts de la misma red, pero no con hosts de redes remotas.",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "29",
+    "question": "¿Cuáles de los siguientes son dos problemas de red potenciales que pueden surgir del funcionamiento del protocolo ARP? (Elija dos).",
+    "options": [
+      "En redes grandes que tienen un ancho de banda bajo, varios broadcasts de ARP pueden causar retrasos en la comunicación de datos.",
+      "Una gran cantidad de transmisiones de solicitud de ARP pueden provocar que la tabla de direcciones MAC del host se desborde e impedir que el host se comunique dentro de la red.",
+      "Varias respuestas ARP provocan que la tabla de direcciones MAC del switch incluya entradas que coinciden con las direcciones MAC de los hosts que están conectados al puerto del switch pertinente.",
+      "Los atacantes de la red podrían manipular las asignaciones de direcciones MAC e IP en mensajes ARP con el objetivo de interceptar el tráfico de la red.",
+      "La configuración manual de asociaciones ARP estáticas puede facilitar el envenenamiento ARP o la suplantación de direcciones MAC."
+    ],
+    "answer": [
+      "En redes grandes que tienen un ancho de banda bajo, varios broadcasts de ARP pueden causar retrasos en la comunicación de datos.",
+      "Los atacantes de la red podrían manipular las asignaciones de direcciones MAC e IP en mensajes ARP con el objetivo de interceptar el tráfico de la red."
+    ],
+    "explanation": "Un gran número de mensajes de broadcast de ARP podría generar retrasos momentáneos en las comunicaciones de datos. Los atacantes de la red podrían manipular las asignaciones de direcciones MAC e IP en mensajes ARP con el objetivo de interceptar el tráfico de la red. Las solicitudes de ARP y las respuestas hacen que se creen entradas en la tabla ARP, no en la tabla de direcciones MAC. Los desbordamientos de la tabla ARP son muy poco probables. Configurar manualmente asociaciones ARP estáticas es una manera de impedir el envenenamiento ARP y la suplantación de direcciones MAC, no de facilitarlos. Las diversas respuestas ARP, cuyo resultado es la tabla de direcciones MAC del switch que contiene entradas que coinciden con las direcciones MAC de los nodos conectados y están asociadas al puerto del switch pertinente, son necesarias para las operaciones normales de reenvío de tramas del switch. No se trata de un problema de red causado por ARP.",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "31",
+    "question": "¿Qué término describe un campo en el encabezado de un paquete IPv4 que contiene un valor binario de 4 bits establecido en 0100?",
+    "options": [
+      "versión",
+      "TTL",
+      "Protocolo",
+      "Dirección IPv4 de origen"
+    ],
+    "answer": [
+      "versión"
+    ],
+    "explanation": "",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "32",
+    "question": "¿Qué propiedad de ARP permite a los hosts de una LAN enviar tráfico a redes remotas?",
+    "options": [
+      "Las respuestas ARP se transmiten en la red cuando un host recibe una solicitud ARP.",
+      "La dirección MAC de destino FF-FF-FF-FF-FF-FF aparece en el encabezado de la trama Ethernet.",
+      "La dirección MAC de origen aparece en el encabezado de la trama Ethernet.",
+      "Los host locales aprenden la dirección MAC del la puerta de enlace predeterminada."
+    ],
+    "answer": [
+      "Los host locales aprenden la dirección MAC del la puerta de enlace predeterminada."
+    ],
+    "explanation": "",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "33",
+    "question": "Observe la imagen. Un administrador de red está conectando un nuevo host a la LAN Tienda. El host necesita comunicarse con redes remotas. Cual direccion IP debería ser configurada como la puerta de enlace predeterminada de el nuevo host?",
+    "options": [
+      "172.19.98.230",
+      "10.98.99.254",
+      "172.19.99.99",
+      "172.19.98.1",
+      "209.165.200.120"
+    ],
+    "answer": [
+      "172.19.98.230"
+    ],
+    "explanation": "",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "34",
+    "question": "Dentro de una red de producción, ¿cuál es el propósito de configurar un switch con una dirección de gateway predeterminado?",
+    "options": [
+      "Un switch debe tener un gateway predeterminado para que se pueda acceder a este por Telnet y SSH.",
+      "Los hosts que están conectados al switch pueden utilizar la dirección de gateway predeterminado del switch para reenviar paquetes a un destino remoto.",
+      "La dirección de gateway predeterminado se utiliza para reenviar los paquetes originados en el switch a las redes remotas.",
+      "Proporciona una dirección de siguiente salto para todo el tráfico que fluye a través del switch."
+    ],
+    "answer": [
+      "La dirección de gateway predeterminado se utiliza para reenviar los paquetes originados en el switch a las redes remotas."
+    ],
+    "explanation": "La dirección de gateway predeterminado permite que un switch reenvíe paquetes originados en ese switch a redes remotas. Una dirección de gateway predeterminado en un switch no proporciona routing de capa 3 para las PC que están conectadas a ese switch. Se puede acceder a un switch desde Telnet siempre y cuando el origen de la conexión Telnet esté en la red local.",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "35",
+    "question": "¿Cuál es una de las ventajas que ofrece el encabezado de IPv6 simplificado sobre el IPv4?",
+    "options": [
+      "Encabezado de menor tamaño",
+      "Pocos requisitos de procesamiento de checksums",
+      "Manejo eficaz de paquetes",
+      "Direcciones IP de origen y destino de menor tamaño"
+    ],
+    "answer": [
+      "Manejo eficaz de paquetes"
+    ],
+    "explanation": "El encabezado de IPv6 simplificado ofrece varias ventajas sobre el IPv4:\n· Mayor eficacia de routing para un buen rendimiento y una buena escalabilidad de velocidad de reenvío\n· Ningún requisito de procesamiento de checksums\n· Mecanismos de encabezado de extensión simplificados y más eficaces (en comparación con el campo Opciones de IPv4)\n· Un campo de identificador de flujo para procesamiento por flujo, sin necesidad de abrir el paquete interno de transporte para identificar los distintos flujos de tráfico",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "36",
+    "question": "¿Cuáles son las dos circunstancias en las que un switch satura una trama por todos los puertos, excepto aquel por el que la recibió? Elija dos opciones.",
+    "options": [
+      "La trama tiene la dirección de difusión como dirección de destino.",
+      "La dirección de origen en la trama es una dirección de multidifusión.",
+      "La dirección de origen en el encabezado de la trama es la dirección de difusión.",
+      "La dirección de destino en la trama es una dirección de unidifusión conocida.",
+      "El switch no conoce la dirección de destino."
+    ],
+    "answer": [
+      "La trama tiene la dirección de difusión como dirección de destino.",
+      "El switch no conoce la dirección de destino."
+    ],
+    "explanation": "Un switch satura una trama por todos los puertos, excepto aquel por el que la recibió, en dos circunstancias: si la trama tiene la dirección de difusión como dirección de destino o si el switch no conoce la dirección de destino.",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "37",
+    "question": "¿Cuál de las siguientes afirmaciones describe el tratamiento de las solicitudes de ARP en el enlace local?",
+    "options": [
+      "Las recibe y las procesa solamente el dispositivo objetivo.",
+      "Las descartan todos los switches de la red local.",
+      "Deben reenviarlas todos los routers de la red local.",
+      "Las reciben y las procesan todos los dispositivos de la red local."
+    ],
+    "answer": [
+      "Las reciben y las procesan todos los dispositivos de la red local."
+    ],
+    "explanation": "Una de las cuestiones negativas de las solicitudes de ARP es que se transmiten por difusión. Esto significa que todos los dispositivos del enlace local deben recibirlas y procesarlas.",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "38",
+    "question": "Se ha pedido a un nuevo administrador de red que introduzca un banner en un dispositivo Cisco. ¿Cuál es la forma más rápida en que un administrador de red podría probar si el banner está configurado correctamente?",
+    "options": [
+      "Reiniciar el dispositivo.",
+      "Salir del modo de configuración global.",
+      "Salgir del modo EXEC privilegiado y pulsar Enter .",
+      "Escribir CTRL-Z en la solicitud de modo privilegiado.",
+      "Apagar y encender el dispositivo."
+    ],
+    "answer": [
+      "Salgir del modo EXEC privilegiado y pulsar Enter ."
+    ],
+    "explanation": "Mientras esté en modo privilegiado, como Router#, escriba exit , presione Enter y aparecerá el mensaje de banner. El ciclo de encendido de un dispositivo de red al que se ha emitido el comando banner motd también mostrará el mensaje de banner, pero esta no es una forma rápida de probar la configuración.",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "39",
+    "question": "Consulte la ilustración. Un usuario en una PC ha transmitido correctamente paquetes a www.cisco.com. ¿A qué dirección IP envia el PC del usuario sus datos fuera de la red local?",
+    "options": [
+      "172.24.255.4",
+      "172.24.1.22",
+      "172.20.1.18",
+      "172.20.0.254",
+      "172.24.255.17"
+    ],
+    "answer": [
+      "172.20.0.254"
+    ],
+    "explanation": "Cuando un host envía paquetes a un destino fuera de su red local, la dirección IP del primer salto encontrada es la puerta de enlace predeterminada.",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "40",
+    "question": "¿Cuáles son las dos funciones principales de un router? Elija dos opciones.",
+    "options": [
+      "Selección de rutas",
+      "Resolución de nombres de dominio",
+      "Envío de paquetes",
+      "Microsegmentación",
+      "Control del flujo"
+    ],
+    "answer": [
+      "Selección de rutas",
+      "Envío de paquetes"
+    ],
+    "explanation": "El router acepta el paquete, accede a su tabla de enrutamiento para determinar la interfaz de salida apropiada según la dirección de destino. A continuación, el router reenvía el paquete fuera de esa interfaz.",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "41",
+    "question": "¿Qué término describe un campo en el encabezado del paquete IPv4 que contiene un valor binario de 4 bits establecido en 0100?",
+    "options": [
+      "header checksum",
+      "TTL",
+      "versión",
+      "Servicios diferenciados"
+    ],
+    "answer": [
+      "versión"
+    ],
+    "explanation": "",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "42",
+    "question": "¿Qué propiedad de ARP hace que las NIC que reciben una solicitud ARP pasen la parte de datos de la trama Ethernet al proceso ARP?",
+    "options": [
+      "El campo de tipo 0x806 aparece en el encabezado de la trama Ethernet.",
+      "Las respuestas ARP se transmiten en la red cuando un host recibe una solicitud ARP.",
+      "La dirección MAC de destino FF-FF-FF-FF-FF-FF aparece en el encabezado de la trama Ethernet.",
+      "Las entradas de una tabla ARP tienen una marca de tiempo y se purgan después de que expire el tiempo de espera."
+    ],
+    "answer": [
+      "El campo de tipo 0x806 aparece en el encabezado de la trama Ethernet."
+    ],
+    "explanation": "",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "43",
+    "question": "Observe la imagen. Un administrador de red está conectando un nuevo host a la LAN médica. El host necesita comunicarse con redes remotas. Cual direccion IP debería ser configurada como la puerta de enlace predeterminada de el nuevo host?",
+    "options": [
+      "10.200.201.254",
+      "192.168.201.1",
+      "192.168.201.200",
+      "192.168.200.80",
+      "203.0.113.222"
+    ],
+    "answer": [
+      "192.168.201.200"
+    ],
+    "explanation": "",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "44",
+    "question": "¿Cuál es el campo del encabezado de IPv4 que se utiliza para evitar que un paquete atraviese una red incesantemente?",
+    "options": [
+      "Número de secuencia",
+      "Tiempo de duración",
+      "Servicios diferenciados",
+      "Número de acuse de recibo"
+    ],
+    "answer": [
+      "Tiempo de duración"
+    ],
+    "explanation": "El valor del campo de tiempo de duración (TTL) del encabezado de IPv4 es el que se utiliza para limitar la vida útil de un paquete. El host emisor establece el valor inicial de TTL que se reduce en uno cada vez que un router procesa el paquete. Si el campo TTL llega a cero, el router descarta el paquete y envía a la dirección IP de origen un mensaje de tiempo superado del protocolo de mensajes de control de Internet (ICMP). El campo de servicios diferenciados (DS) se utiliza para determinar la prioridad de cada paquete. Los campos de número de secuencia y de número de acuse de recibo se encuentran en el encabezado TCP.",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "45",
+    "question": "¿Qué entrada de la tabla de routing tiene una dirección de siguiente salto asociada con una red de destino?",
+    "options": [
+      "Rutas locales",
+      "Rutas remotas",
+      "Rutas conectadas directamente",
+      "Rutas de origen C y L"
+    ],
+    "answer": [
+      "Rutas remotas"
+    ],
+    "explanation": "En la tabla de routing, las entradas de rutas remotas tienen una dirección IP de siguiente salto. Esta es la dirección IP de la interfaz de router del siguiente dispositivo que se utilizará para llegar a la red de destino. Las rutas locales y conectadas directamente no tienen un siguiente salto porque no se requiere atravesar otro router para llegar a ellas.",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "45",
+    "question": "¿Cómo aseguran los hosts que los paquetes se dirijan al destino de red correcto?",
+    "options": [
+      "Envían un paquete de consulta al gateway predeterminado en el que preguntan por la ruta más adecuada.",
+      "Buscan una ruta hacia la dirección de destino de red en su propia tabla de enrutamiento local y transmiten esta información al gateway predeterminado.",
+      "Siempre dirigen los paquetes al gateway predeterminado, que es responsable de la entrega de los paquetes.",
+      "Deben mantener su propia tabla de enrutamiento local que contenga una ruta a la interfaz loopback, una ruta de red local y una ruta predeterminada remota."
+    ],
+    "answer": [
+      "Deben mantener su propia tabla de enrutamiento local que contenga una ruta a la interfaz loopback, una ruta de red local y una ruta predeterminada remota."
+    ],
+    "explanation": "Los hosts deben mantener su propia tabla de enrutamiento local para asegurar que los paquetes de la capa de red se dirijan a la red de destino correcta. Por lo general, esta tabla local contiene una ruta hacia la interfaz loopback, una ruta hacia la red a la cual está conectado el host y una ruta predeterminada local, la cual representa la ruta que los paquetes deben seguir para llegar a todas las direcciones de red remotas.",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "47",
+    "question": "Cuando se transportan datos de aplicaciones en tiempo real, como streaming audio y video, ¿qué campo en el encabezado de IPv6 se puede utilizar para informar a los routers y los switches que deben mantener la misma ruta para los paquetes en la misma conversación?",
+    "options": [
+      "Identificador de flujo",
+      "Siguiente encabezado",
+      "Clase de tráfico",
+      "Servicios diferenciados"
+    ],
+    "answer": [
+      "Identificador de flujo"
+    ],
+    "explanation": "El campo Identificador de flujo del encabezado de IPv6 es un campo de 20 bits que proporciona un servicio especial para aplicaciones en tiempo real. Este campo se puede utilizar para indicar a los routers y switches que deben mantener la misma ruta para el flujo de paquetes, a fin de evitar que estos se reordenen.",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "48",
+    "question": "Un técnico de red emite el comando arp -d * en una PC después de volver a configurar el router que está conectado a la LAN. ¿Cuál es el resultado después de emitir este comando?",
+    "options": [
+      "Se muestra el contenido actual de la caché ARP.",
+      "Se sincroniza la caché ARP con la interfaz de router.",
+      "Se muestra la información detallada de la caché ARP.",
+      "Se borra la caché ARP."
+    ],
+    "answer": [
+      "Se borra la caché ARP."
+    ],
+    "explanation": "Al emitir el comando arp –d * en una PC, se borra el contenido de la caché ARP. Esto resulta útil cuando un técnico de redes quiere asegurarse de que la caché contenga información actualizada.",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "49",
+    "question": "Consulte la ilustración. En la ilustración, se muestra una pequeña red conmutada y el contenido de la tabla de direcciones MAC del switch. La PC1 envió una trama dirigida a la PC3. ¿Qué hará el switch con la trama?",
+    "options": [
+      "El switch reenviará la trama a todos los puertos, excepto al puerto 4.",
+      "El switch reenviará la trama a todos los puertos.",
+      "El switch descartará la trama.",
+      "El switch reenviará la trama solamente al puerto 2.",
+      "El switch reenviará la trama solamente a los puertos 1 y 3."
+    ],
+    "answer": [
+      "El switch reenviará la trama a todos los puertos, excepto al puerto 4."
+    ],
+    "explanation": "La dirección MAC de la PC3 no figura en la tabla MAC del switch. Dado que el switch no sabe dónde enviar la trama dirigida a la PC3, la reenvía a todos los puertos, excepto el puerto 4, que es el puerto de entrada.",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "50",
+    "question": "¿Qué término describe un campo en el encabezado de un paquete IPv4 utilizado para identificar el protocolo de siguiente nivel?",
+    "options": [
+      "Dirección IPv4 de origen",
+      "Dirección IPv4 de destino",
+      "TTL",
+      "protocolo"
+    ],
+    "answer": [
+      "protocolo"
+    ],
+    "explanation": "",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "51",
+    "question": "¿Qué propiedad de ARP obliga a todas las NIC Ethernet a procesar una solicitud ARP?",
+    "options": [
+      "La dirección MAC de destino FF-FF-FF-FF-FF-FF aparece en el encabezado de la trama Ethernet.",
+      "Las respuestas ARP se transmiten en la red cuando un host recibe una solicitud ARP.",
+      "La dirección MAC de origen aparece en el encabezado de la trama Ethernet.",
+      "El campo de tipo 0x806 aparece en el encabezado de la trama Ethernet."
+    ],
+    "answer": [
+      "La dirección MAC de destino FF-FF-FF-FF-FF-FF aparece en el encabezado de la trama Ethernet."
+    ],
+    "explanation": "",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "52",
+    "question": "Observe la imagen. Un administrador de red está conectando un nuevo host a la LAN Payroll. El host necesita comunicarse con redes remotas. Cual direccion IP debería ser configurada como la puerta de enlace predeterminada de el nuevo host?",
+    "options": [
+      "10.27.15.17",
+      "203.0.113.39",
+      "10.27.14.148",
+      "10.14.15.254",
+      "10.27.14.1"
+    ],
+    "answer": [
+      "10.27.14.148"
+    ],
+    "explanation": "",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "53",
+    "question": "¿Qué sucede cuando se ingresa el comando transport input ssh en las líneas vty del switch?",
+    "options": [
+      "El cliente SSH en el switch está habilitado.",
+      "El switch requiere una combinación de nombre de usuario/contraseña para el acceso remoto.",
+      "El switch requiere conexiones remotas a través de un software cliente propietario.",
+      "La comunicación entre el switch y los usuarios remotos está cifrada."
+    ],
+    "answer": [
+      "La comunicación entre el switch y los usuarios remotos está cifrada."
+    ],
+    "explanation": "El comando transport input ssh cuando se introduce en el switch vty (líneas de terminal virtuales) cifrará todas las conexiones entrantes.",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "54",
+    "question": "¿Qué término describe un campo en el encabezado del paquete IPv4 que contiene una dirección de unidifusión, multidifusión o difusión?",
+    "options": [
+      "header checksum",
+      "Protocolo",
+      "TTL",
+      "dirección IPv4 de destino"
+    ],
+    "answer": [
+      "dirección IPv4 de destino"
+    ],
+    "explanation": "",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "55",
+    "question": "¿Qué propiedad de ARP causa una respuesta sólo a origen que envía una solicitud ARP?",
+    "options": [
+      "Las respuestas ARP se transmiten en la red cuando un host recibe una solicitud ARP.",
+      "El campo de tipo 0x806 aparece en el encabezado de la trama Ethernet.",
+      "La dirección MAC de destino FF-FF-FF-FF-FF-FF aparece en el encabezado de la trama Ethernet.",
+      "La dirección MAC de origen aparece en el encabezado de la trama Ethernet."
+    ],
+    "answer": [
+      "La dirección MAC de origen aparece en el encabezado de la trama Ethernet."
+    ],
+    "explanation": "",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "56",
+    "question": "Observe la imagen. Un administrador de red está conectando un nuevo host a la LAN de servicio. El host necesita comunicarse con redes remotas. Cual direccion IP debería ser configurada como la puerta de enlace predeterminada de el nuevo host?",
+    "options": [
+      "192.168.166.46",
+      "192.168.167.166",
+      "10.166.167.254",
+      "192.168.167.1",
+      "198.51.100.189"
+    ],
+    "answer": [
+      "192.168.167.166"
+    ],
+    "explanation": "",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "57",
+    "question": "¿Qué término describe un campo en el encabezado de un paquete IPv4 utilizado para detectar daños en el encabezado IPv4?",
+    "options": [
+      "Dirección IPv4 de origen",
+      "Protocolo",
+      "header checksum",
+      "TTL"
+    ],
+    "answer": [
+      "header checksum"
+    ],
+    "explanation": "",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "58",
+    "question": "Observe la imagen. Un administrador de red está conectando un nuevo host a Manager LAN. El host necesita comunicarse con redes remotas. Cual direccion IP debería ser configurada como la puerta de enlace predeterminada de el nuevo host?",
+    "options": [
+      "10.118.62.196",
+      "10.62.63.254",
+      "10.118.63.65",
+      "209.165.200.87",
+      "10.118.62.1"
+    ],
+    "answer": [
+      "10.118.62.196"
+    ],
+    "explanation": "",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "59",
+    "question": "¿Qué término describe un campo en el encabezado de un paquete IPv4 que contiene un valor binario de 32 bits asociado a una interfaz en el dispositivo de envío?",
+    "options": [
+      "Dirección IPv4 de origen",
+      "Protocolo",
+      "TTL",
+      "header checksum"
+    ],
+    "answer": [
+      "Dirección IPv4 de origen"
+    ],
+    "explanation": "",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "60",
+    "question": "¿Qué propiedad de ARP hace que las asignaciones de IP a MAC almacenadas en caché permanezcan más tiempo en la memoria?",
+    "options": [
+      "La tabla de direcciones Puerto a MAC de un switch tiene las mismas entradas que la tabla ARP del switch.\nLas entradas de una tabla ARP tienen una marca de tiempo y se purgan después de que expire el tiempo de espera.\nEl campo de tipo 0x806 aparece en el encabezado de la trama Ethernet.\nUna entrada de dirección IP a MAC estática se puede introducir manualmente en una tabla ARP.",
+      "La tabla de direcciones Puerto a MAC de un switch tiene las mismas entradas que la tabla ARP del switch.",
+      "Las entradas de una tabla ARP tienen una marca de tiempo y se purgan después de que expire el tiempo de espera.",
+      "El campo de tipo 0x806 aparece en el encabezado de la trama Ethernet.",
+      "Una entrada de dirección IP a MAC estática se puede introducir manualmente en una tabla ARP."
+    ],
+    "answer": [
+      "Las entradas de una tabla ARP tienen una marca de tiempo y se purgan después de que expire el tiempo de espera."
+    ],
+    "explanation": "",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "61",
+    "question": "Refiérase a la exposición. Un administrador de red está conectando un nuevo host a la LAN del Registrador. El host necesita comunicarse con redes remotas. Cual direccion IP debería ser configurada como la puerta de enlace predeterminada de el nuevo host?",
+    "options": [
+      "192.168.235.1\n192.168.235.234\n203.0.113.3\n192.168.234.114\n10.234.235.254",
+      "192.168.235.1\n192.168.235.234\n203.0.113.3\n192.168.234.114\n10.234.235.254",
+      "192.168.235.1",
+      "192.168.235.234",
+      "203.0.113.3",
+      "192.168.234.114",
+      "10.234.235.254"
+    ],
+    "answer": [
+      "192.168.235.234"
+    ],
+    "explanation": "",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "62",
+    "question": "¿Qué propiedad de ARP permite que las direcciones MAC de los servidores de uso frecuente se fijen en la tabla ARP?",
+    "options": [
+      "La tabla de direcciones Puerto a MAC de un switch tiene las mismas entradas que la tabla ARP del switch.\nUna entrada de dirección IP a MAC estática se puede introducir manualmente en una tabla ARP.\nLas entradas de una tabla ARP tienen una marca de tiempo y se purgan después de que expire el tiempo de espera.\nEl campo de tipo 0x806 aparece en el encabezado de la trama Ethernet.",
+      "La tabla de direcciones Puerto a MAC de un switch tiene las mismas entradas que la tabla ARP del switch.\nUna entrada de dirección IP a MAC estática se puede introducir manualmente en una tabla ARP.\nLas entradas de una tabla ARP tienen una marca de tiempo y se purgan después de que expire el tiempo de espera.\nEl campo de tipo 0x806 aparece en el encabezado de la trama Ethernet.",
+      "La tabla de direcciones Puerto a MAC de un switch tiene las mismas entradas que la tabla ARP del switch.",
+      "Una entrada de dirección IP a MAC estática se puede introducir manualmente en una tabla ARP.",
+      "Las entradas de una tabla ARP tienen una marca de tiempo y se purgan después de que expire el tiempo de espera.",
+      "El campo de tipo 0x806 aparece en el encabezado de la trama Ethernet."
+    ],
+    "answer": [
+      "Una entrada de dirección IP a MAC estática se puede introducir manualmente en una tabla ARP."
+    ],
+    "explanation": "",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "63",
+    "question": "¿Qué término describe un campo en el encabezado de un paquete IPv4 que contiene un valor binario de 8 bits utilizado para determinar la prioridad de cada paquete?",
+    "options": [
+      "Servicios diferenciados\nDirección IPv4 de origen\nDirección IPv4 de destino\nTTL",
+      "Servicios diferenciados\nDirección IPv4 de origen\nDirección IPv4 de destino\nTTL",
+      "Servicios diferenciados",
+      "Dirección IPv4 de origen",
+      "Dirección IPv4 de destino",
+      "TTL"
+    ],
+    "answer": [
+      "Servicios diferenciados"
+    ],
+    "explanation": "",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "64",
+    "question": "Observe la imagen. Un administrador de red está conectando un nuevo host a la LAN del Registrador. El host necesita comunicarse con redes remotas. Cual direccion IP debería ser configurada como la puerta de enlace predeterminada de el nuevo host?",
+    "options": [
+      "192.168.225.223\n192.168.225.1\n10.224.225.254\n203.0.113.246\n192.168.224.103",
+      "192.168.225.223\n192.168.225.1\n10.224.225.254\n203.0.113.246\n192.168.224.103",
+      "192.168.225.223",
+      "192.168.225.1",
+      "10.224.225.254",
+      "203.0.113.246",
+      "192.168.224.103"
+    ],
+    "answer": [
+      "192.168.225.223"
+    ],
+    "explanation": "",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "65",
+    "question": "¿Qué propiedad de ARP hace que la solicitud inunde todos los puertos de un switch excepto el puerto que recibe la solicitud ARP?",
+    "options": [
+      "La dirección MAC de destino FF-FF-FF-FF-FF-FF aparece en el encabezado de la trama Ethernet.\nLas respuestas ARP se transmiten en la red cuando un host recibe una solicitud ARP.\nLa dirección MAC de origen aparece en el encabezado de la trama Ethernet.\nEl campo de tipo 0x806 aparece en el encabezado de la trama Ethernet.",
+      "La dirección MAC de destino FF-FF-FF-FF-FF-FF aparece en el encabezado de la trama Ethernet.\nLas respuestas ARP se transmiten en la red cuando un host recibe una solicitud ARP.\nLa dirección MAC de origen aparece en el encabezado de la trama Ethernet.\nEl campo de tipo 0x806 aparece en el encabezado de la trama Ethernet.",
+      "La dirección MAC de destino FF-FF-FF-FF-FF-FF aparece en el encabezado de la trama Ethernet.",
+      "Las respuestas ARP se transmiten en la red cuando un host recibe una solicitud ARP.",
+      "La dirección MAC de origen aparece en el encabezado de la trama Ethernet.",
+      "El campo de tipo 0x806 aparece en el encabezado de la trama Ethernet."
+    ],
+    "answer": [
+      "La dirección MAC de destino FF-FF-FF-FF-FF-FF aparece en el encabezado de la trama Ethernet."
+    ],
+    "explanation": "",
+    "source": "modulos_8_10.html"
+  },
+  {
+    "id": "67",
+    "question": "¿Qué término describe un campo en el encabezado de un paquete IPv4 utilizado para limitar la duración de un paquete?",
+    "options": [
+      "protocolo\nDirección IPv4 de origen\nTTL\nheader checksum",
+      "protocolo",
+      "Dirección IPv4 de origen",
+      "TTL",
+      "header checksum"
+    ],
+    "answer": [
+      "TTL"
+    ],
+    "explanation": "",
+    "source": "modulos_8_10.html"
+  }
+]
